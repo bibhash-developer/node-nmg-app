@@ -1,0 +1,42 @@
+{
+  "name": "Node Test App",
+  "version": "1.0.0",
+  "description": "Node.js Restful CRUD API with Node.js, Express and MySQL",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mysql",
+    "restapi"
+  ],
+  "author": "Bibhash",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "bull": "^4.16.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "jquery": "^3.7.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^3.6.12",
+    "mongoose": "^8.19.4",
+    "multer": "^2.0.2",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.15.2",
+    "nodemailer": "^7.0.5",
+    "nodemon": "^3.1.9",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "prompt-sync": "^4.2.0",
+    "select2": "^4.1.0-rc.0",
+    "sequelize": "^6.37.7",
+    "validator": "^13.15.0"
+  }
+}
